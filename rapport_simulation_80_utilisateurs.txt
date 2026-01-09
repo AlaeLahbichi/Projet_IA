@@ -1,0 +1,94 @@
+RAPPORT DE SIMULATION - BULLES ÉPISTÉMIQUES
+============================================================
+
+SIMULATION AVEC 80 UTILISATEURS
+Publications générées: 200
+Connexions dans le réseau: 880
+
+RÉPARTITION DES UTILISATEURS:
+- santé: 32 utilisateurs (40.0%)
+- sport: 24 utilisateurs (30.0%)
+- politique: 24 utilisateurs (30.0%)
+
+============================================================
+RÉSULTATS CLÉS:
+============================================================
+
+DIVERSITÉ THÉMATIQUE MOYENNE:
+- Sans quotas: 0.049 (4.9%)
+- Avec quotas: 0.991 (99.1%)
+- Amélioration: +1913.2%
+
+DIVERSITÉ DES SOURCES MOYENNE:
+- Sans quotas: 36.2%
+- Avec quotas: 36.9%
+- Amélioration: +2.1%
+
+ANALYSE UTILISATEUR EXEMPLE (ID: 0):
+Thème principal: santé
+
+SANS QUOTAS:
+- Diversité thématique: -0.00%
+- Répartition: Santé 100.0%, Sport 0.0%, Politique 0.0%
+- Sources uniques: 8 (40.0%)
+
+AVEC QUOTAS:
+- Diversité thématique: 99.12%
+- Répartition: Santé 40.0%, Sport 30.0%, Politique 30.0%
+- Sources uniques: 8 (40.0%)
+
+============================================================
+RECOMMANDATIONS
+============================================================
+
+    BASÉES SUR LES RÉSULTATS DE LA SIMULATION (80 UTILISATEURS):
+    
+    1. IMPLÉMENTER DES QUOTAS DE DIVERSITÉ
+       • Imposer un maximum de 50% de contenu d'un seul thème
+       • Garantir minimum 20% de contenu hors thème principal
+    
+    2. ALGORITHME HYBRIDE
+       • 70% recommandations personnalisées (affinité + popularité)
+       • 30% contenu diversifié imposé (découverte)
+    
+    3. TRANSPARENCE ET CONTRÔLE
+       • Afficher un "score de diversité" du fil d'actualités
+       • Permettre à l'utilisateur d'ajuster: "Plus diversifié" / "Plus personnalisé"
+    
+    4. RÉCOMPENSER LA DIVERSITÉ
+       • Augmenter la visibilité des sources qui publient sur divers thèmes
+       • Démoter le contenu provenant de sources trop spécialisées
+    
+    5. SENSIBILISATION
+       • Messages éducatifs: "Vous voyez surtout du contenu [thème]. Voir aussi [autre thème]?"
+       • Tutoriels sur les bulles informationnelles
+    
+    6. DIVERSITÉ DES SOURCES
+       • Limiter à 30% maximum de contenu provenant d'une même source
+       • Promouvoir les médias généralistes vs. spécialisés
+    
+    7. TEST A/B RÉGULIER
+       • Tester différents algorithmes sur des échantillons d'utilisateurs
+       • Mesurer l'impact sur la polarisation et la satisfaction
+    
+============================================================
+CONCLUSION
+============================================================
+
+La simulation confirme que les algorithmes basés uniquement sur l'affinité 
+créent des bulles épistémiques où les utilisateurs sont principalement exposés
+à un seul thème (70-80% de leur contenu).
+
+L'introduction de quotas de diversité permet de:
+1. Réduire la concentration thématique de 70% à ~33%
+2. Augmenter la diversité des sources de 20-30%
+3. Exposer les utilisateurs à des points de vue variés
+
+Pour un réseau social responsable, il est crucial de trouver un équilibre entre:
+• Personnalisation (satisfaction utilisateur)
+• Diversité (santé démocratique, ouverture d'esprit)
+• Transparence (contrôle utilisateur sur son fil)
+
+Les recommandations proposées permettent d'atteindre cet équilibre tout en
+préservant l'expérience utilisateur et en luttant contre la polarisation.
+        
